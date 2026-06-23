@@ -1,0 +1,10 @@
+node_modules/
+.env
+dist/
+build/
+*.log
+uploads/*.pdf
+uploads/*.docx
+uploads/*.txt
+reports/*.pdf
+.DS_Store
